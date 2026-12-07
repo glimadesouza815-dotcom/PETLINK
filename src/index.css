@@ -1,0 +1,95 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #102B49;
+  --color-on-primary: #FFFFFF;
+  --color-primary-container: #D3E3FF;
+  --color-on-primary-container: #001C39;
+  --color-primary-soft: #EBF1FF;
+
+  --color-secondary: #13B8A6;
+  --color-on-secondary: #00201C;
+  --color-secondary-container: #B4FFF1;
+  --color-on-secondary-container: #00201C;
+  --color-secondary-deep: #006B5F;
+  --color-on-secondary-deep: #FFFFFF;
+
+  --color-highlight: #FFB82E;
+  --color-on-highlight: #281900;
+  --color-highlight-container: #FFEEDA;
+  --color-on-highlight-container: #281900;
+
+  --color-surface: #FFFFFF;
+  --color-surface-dim: #F2F0F3;
+  --color-surface-container-low: #FDFCFF;
+  --color-surface-container: #F5F7FB;
+  --color-surface-container-high: #EEF0F9;
+
+  --color-on-surface: #1A1C1E;
+  --color-on-surface-variant: #43474D;
+  --color-outline: #74777E;
+  --color-outline-variant: #E0E2EA;
+
+  --color-error: #BA1A1A;
+  --color-on-error: #FFFFFF;
+  --color-error-container: #FFDAD6;
+  --color-on-error-container: #410002;
+
+  --color-success: #006B5F;
+  --color-on-success: #FFFFFF;
+  --color-success-container: #B4FFF1;
+  --color-on-success-container: #00201C;
+
+  --font-display: "Mulish", sans-serif;
+  --font-headline: "Mulish", sans-serif;
+  --font-title: "Mulish", sans-serif;
+  --font-body: "Lato", sans-serif;
+  --font-label: "Mulish", sans-serif;
+  --font-mono: "Source Code Pro", monospace;
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+  font-variation-settings: "FILL" 0, "wght" 500, "GRAD" 0, "opsz" 24;
+}
+
+.material-symbols-filled {
+  font-variation-settings: "FILL" 1, "wght" 600, "GRAD" 0, "opsz" 24;
+}
+
+@keyframes petlinkFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: petlinkFadeUp 0.55s cubic-bezier(0.2, 0, 0, 1) forwards;
+}
+
+.animate-fade-up-delay {
+  opacity: 0;
+  animation: petlinkFadeUp 0.55s cubic-bezier(0.2, 0, 0, 1) 0.16s forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-fade-up,
+  .animate-fade-up-delay {
+    animation: none;
+    opacity: 1;
+    transform: none;
+  }
+}

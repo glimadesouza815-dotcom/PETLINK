@@ -1,0 +1,6 @@
+{
+  "name": "PETLINK",
+  "description": "Rede comunitária para localizar pets perdidos, registrar animais encontrados e reunir famílias.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
